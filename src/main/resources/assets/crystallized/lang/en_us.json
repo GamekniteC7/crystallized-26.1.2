@@ -1,13 +1,7 @@
 {
-  "itemGroup.crystallized": "Example Mod Tab",
-  "block.crystallized.example_block": "Example Block",
-  "item.crystallized.example_item": "Example Item",
+  "item.crystallized.charged_crystal": "Charged Crystal",
+  "item.crystallized.dull_crystal": "Dull Crystal",
+  "item.crystallized.dull_crystal_shard": "Dull Crystal Shard",
 
-  "crystallized.configuration.title": "Crystallized Configs",
-  "crystallized.configuration.section.crystallized.common.toml": "Crystallized Configs",
-  "crystallized.configuration.section.crystallized.common.toml.title": "Crystallized Configs",
-  "crystallized.configuration.items": "Item List",
-  "crystallized.configuration.logDirtBlock": "Log Dirt Block",
-  "crystallized.configuration.magicNumberIntroduction": "Magic Number Text",
-  "crystallized.configuration.magicNumber": "Magic Number"
+  "block.crystallized.crystal_ore": "Crystal Ore"
 }
