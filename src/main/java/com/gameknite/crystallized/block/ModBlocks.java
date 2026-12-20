@@ -20,7 +20,7 @@ public class ModBlocks {
             DeferredRegister.createBlocks(Crystallized.MODID);
 
     public static final DeferredBlock<Block> CRYSTAL_ORE = registerBlock("crystal_ore",
-            properties -> new DropExperienceBlock(UniformInt.of(10, 15), properties.strength(3.0f)
+            properties -> new DropExperienceBlock(UniformInt.of(10, 15), properties.strength(17.0f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)
                     .lightLevel(state -> 7)));
