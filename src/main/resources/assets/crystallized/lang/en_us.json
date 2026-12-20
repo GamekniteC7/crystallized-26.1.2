@@ -1,0 +1,13 @@
+{
+  "itemGroup.crystallized": "Example Mod Tab",
+  "block.crystallized.example_block": "Example Block",
+  "item.crystallized.example_item": "Example Item",
+
+  "crystallized.configuration.title": "Crystallized Configs",
+  "crystallized.configuration.section.crystallized.common.toml": "Crystallized Configs",
+  "crystallized.configuration.section.crystallized.common.toml.title": "Crystallized Configs",
+  "crystallized.configuration.items": "Item List",
+  "crystallized.configuration.logDirtBlock": "Log Dirt Block",
+  "crystallized.configuration.magicNumberIntroduction": "Magic Number Text",
+  "crystallized.configuration.magicNumber": "Magic Number"
+}
