@@ -8,7 +8,6 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
@@ -30,7 +29,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
     @Override
     protected void generate() {
         add(ModBlocks.CRYSTAL_ORE.get(),
-                createMultipleOreDrops(ModBlocks.CRYSTAL_ORE.get(), ModItems.DULL_CRYSTAL_SHARD.get(), 1, 2));
+                createMultipleOreDrops(ModBlocks.CRYSTAL_ORE.get(), ModItems.DULL_CRYSTAL_SHARD.get(), 1, 1));
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block block, Item item, float minDrops, float maxDrops) {

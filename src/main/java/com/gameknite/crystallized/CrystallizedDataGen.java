@@ -3,6 +3,7 @@ package com.gameknite.crystallized;
 import com.gameknite.crystallized.datagen.ModBlockLootTableProvider;
 import com.gameknite.crystallized.datagen.ModBlockTagsProvider;
 import com.gameknite.crystallized.datagen.ModModelProvider;
+import com.gameknite.crystallized.datagen.ModRecipeProvider;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.loot.LootTableProvider;
@@ -27,5 +28,7 @@ public class CrystallizedDataGen {
         generator.addProvider(true, new ModBlockTagsProvider(packOutput, lookupProvider));
         generator.addProvider(true, new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
+
+        generator.addProvider(true, new ModRecipeProvider.Runner(packOutput, lookupProvider));
     }
 }

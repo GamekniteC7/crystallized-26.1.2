@@ -13,6 +13,7 @@ public class ModItems {
     public static final DeferredItem<Item> CHARGED_CRYSTAL = ITEMS.registerSimpleItem("charged_crystal");
     public static final DeferredItem<Item> DULL_CRYSTAL = ITEMS.registerSimpleItem("dull_crystal");
     public static final DeferredItem<Item> DULL_CRYSTAL_SHARD = ITEMS.registerSimpleItem("dull_crystal_shard");
+    public static final DeferredItem<Item> CRYSTALLIZED_UPGRADE_SMITHING_TEMPLATE = ITEMS.registerSimpleItem("crystallized_upgrade_smithing_template");
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
